@@ -1,0 +1,6 @@
+[workspace]
+members = ["ext/mitsunari"]
+resolver = "2"
+
+[profile.release]
+lto = true

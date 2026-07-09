@@ -1,0 +1,10 @@
+{
+  "id": 12345,
+  "name": "Ada Lovelace",
+  "email": "ada@example.com",
+  "active": true,
+  "roles": ["admin", "user"],
+  "created_at": "2024-01-15T09:30:00Z",
+  "score": 98.6,
+  "tags": null
+}

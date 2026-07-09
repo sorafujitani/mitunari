@@ -1,0 +1,4 @@
+# Large datasets fetched from nativejson-benchmark via `rake benchmark:fetch`.
+/twitter.json
+/canada.json
+/citm_catalog.json

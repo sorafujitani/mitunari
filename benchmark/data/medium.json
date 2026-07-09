@@ -1,0 +1,567 @@
+{
+  "page": 1,
+  "per_page": 18,
+  "total": 18,
+  "generated_at": "2024-01-15T00:00:00Z",
+  "users": [
+    {
+      "id": 1000,
+      "name": "Donald Torvalds",
+      "email": "user0@example.com",
+      "active": true,
+      "score": 18.34,
+      "address": {
+        "city": "Toronto",
+        "zip": "76820",
+        "geo": {
+          "lat": -61.9166,
+          "lng": -123.842
+        }
+      },
+      "tags": [
+        "infra",
+        "benchmark",
+        "parser"
+      ],
+      "history": [
+        {
+          "event": "logout",
+          "at": "2024-01-15T09:30:00Z"
+        },
+        {
+          "event": "login",
+          "at": "2024-02-15T09:30:00Z"
+        },
+        {
+          "event": "logout",
+          "at": "2024-03-15T09:30:00Z"
+        }
+      ]
+    },
+    {
+      "id": 1001,
+      "name": "Ken Liskov",
+      "email": "user1@example.com",
+      "active": false,
+      "score": 18.18,
+      "address": {
+        "city": "Kyoto",
+        "zip": "83104",
+        "geo": {
+          "lat": -35.2364,
+          "lng": 8.9123
+        }
+      },
+      "tags": [
+        "data",
+        "ruby",
+        "parser",
+        "benchmark"
+      ],
+      "history": [
+        {
+          "event": "logout",
+          "at": "2024-01-15T09:30:00Z"
+        },
+        {
+          "event": "view",
+          "at": "2024-02-15T09:30:00Z"
+        },
+        {
+          "event": "view",
+          "at": "2024-03-15T09:30:00Z"
+        }
+      ]
+    },
+    {
+      "id": 1002,
+      "name": "Grace Knuth",
+      "email": "user2@example.com",
+      "active": false,
+      "score": 59.24,
+      "address": {
+        "city": "Berlin",
+        "zip": "69092",
+        "geo": {
+          "lat": 19.3581,
+          "lng": -118.6113
+        }
+      },
+      "tags": [
+        "rust",
+        "benchmark",
+        "ruby"
+      ],
+      "history": [
+        {
+          "event": "logout",
+          "at": "2024-01-15T09:30:00Z"
+        },
+        {
+          "event": "logout",
+          "at": "2024-02-15T09:30:00Z"
+        }
+      ]
+    },
+    {
+      "id": 1003,
+      "name": "Dennis Hamilton",
+      "email": "user3@example.com",
+      "active": true,
+      "score": 23.09,
+      "address": {
+        "city": "Lisbon",
+        "zip": "48555",
+        "geo": {
+          "lat": -0.8682,
+          "lng": -167.6201
+        }
+      },
+      "tags": [
+        "ruby",
+        "benchmark"
+      ],
+      "history": [
+        {
+          "event": "view",
+          "at": "2024-01-15T09:30:00Z"
+        },
+        {
+          "event": "view",
+          "at": "2024-02-15T09:30:00Z"
+        }
+      ]
+    },
+    {
+      "id": 1004,
+      "name": "Alan Liskov",
+      "email": "user4@example.com",
+      "active": false,
+      "score": 54.67,
+      "address": {
+        "city": "Oslo",
+        "zip": "09692",
+        "geo": {
+          "lat": 84.5252,
+          "lng": 99.0478
+        }
+      },
+      "tags": [
+        "async",
+        "parser"
+      ],
+      "history": [
+        {
+          "event": "purchase",
+          "at": "2024-01-15T09:30:00Z"
+        },
+        {
+          "event": "view",
+          "at": "2024-02-15T09:30:00Z"
+        }
+      ]
+    },
+    {
+      "id": 1005,
+      "name": "Ken Knuth",
+      "email": "user5@example.com",
+      "active": false,
+      "score": 4.52,
+      "address": {
+        "city": "Toronto",
+        "zip": "89812",
+        "geo": {
+          "lat": -20.0381,
+          "lng": -82.3143
+        }
+      },
+      "tags": [
+        "infra"
+      ],
+      "history": [
+        {
+          "event": "login",
+          "at": "2024-01-15T09:30:00Z"
+        },
+        {
+          "event": "view",
+          "at": "2024-02-15T09:30:00Z"
+        }
+      ]
+    },
+    {
+      "id": 1006,
+      "name": "Dennis Lovelace",
+      "email": "user6@example.com",
+      "active": true,
+      "score": 98.69,
+      "address": {
+        "city": "Toronto",
+        "zip": "62592",
+        "geo": {
+          "lat": -54.2312,
+          "lng": -178.012
+        }
+      },
+      "tags": [
+        "json",
+        "ruby",
+        "async"
+      ],
+      "history": [
+        {
+          "event": "purchase",
+          "at": "2024-01-15T09:30:00Z"
+        },
+        {
+          "event": "login",
+          "at": "2024-02-15T09:30:00Z"
+        },
+        {
+          "event": "purchase",
+          "at": "2024-03-15T09:30:00Z"
+        }
+      ]
+    },
+    {
+      "id": 1007,
+      "name": "Edsger Hamilton",
+      "email": "user7@example.com",
+      "active": true,
+      "score": 65.11,
+      "address": {
+        "city": "Lisbon",
+        "zip": "08392",
+        "geo": {
+          "lat": 22.1937,
+          "lng": -60.8767
+        }
+      },
+      "tags": [
+        "web",
+        "infra",
+        "systems",
+        "benchmark"
+      ],
+      "history": [
+        {
+          "event": "view",
+          "at": "2024-01-15T09:30:00Z"
+        },
+        {
+          "event": "view",
+          "at": "2024-02-15T09:30:00Z"
+        },
+        {
+          "event": "logout",
+          "at": "2024-03-15T09:30:00Z"
+        }
+      ]
+    },
+    {
+      "id": 1008,
+      "name": "Grace Lovelace",
+      "email": "user8@example.com",
+      "active": true,
+      "score": 11.96,
+      "address": {
+        "city": "Berlin",
+        "zip": "52992",
+        "geo": {
+          "lat": 39.9113,
+          "lng": -95.0454
+        }
+      },
+      "tags": [
+        "web",
+        "async"
+      ],
+      "history": [
+        {
+          "event": "purchase",
+          "at": "2024-01-15T09:30:00Z"
+        },
+        {
+          "event": "logout",
+          "at": "2024-02-15T09:30:00Z"
+        },
+        {
+          "event": "logout",
+          "at": "2024-03-15T09:30:00Z"
+        }
+      ]
+    },
+    {
+      "id": 1009,
+      "name": "Grace Knuth",
+      "email": "user9@example.com",
+      "active": true,
+      "score": 31.44,
+      "address": {
+        "city": "Austin",
+        "zip": "18141",
+        "geo": {
+          "lat": -64.9203,
+          "lng": 37.5903
+        }
+      },
+      "tags": [
+        "parser",
+        "infra",
+        "json"
+      ],
+      "history": [
+        {
+          "event": "logout",
+          "at": "2024-01-15T09:30:00Z"
+        },
+        {
+          "event": "view",
+          "at": "2024-02-15T09:30:00Z"
+        },
+        {
+          "event": "logout",
+          "at": "2024-03-15T09:30:00Z"
+        }
+      ]
+    },
+    {
+      "id": 1010,
+      "name": "Margaret Ritchie",
+      "email": "user10@example.com",
+      "active": true,
+      "score": 87.15,
+      "address": {
+        "city": "Austin",
+        "zip": "48925",
+        "geo": {
+          "lat": 68.9904,
+          "lng": -63.2358
+        }
+      },
+      "tags": [
+        "data",
+        "web",
+        "systems"
+      ],
+      "history": [
+        {
+          "event": "login",
+          "at": "2024-01-15T09:30:00Z"
+        }
+      ]
+    },
+    {
+      "id": 1011,
+      "name": "Dennis Ritchie",
+      "email": "user11@example.com",
+      "active": false,
+      "score": 35.26,
+      "address": {
+        "city": "Berlin",
+        "zip": "58053",
+        "geo": {
+          "lat": 1.9345,
+          "lng": -29.732
+        }
+      },
+      "tags": [
+        "ruby"
+      ],
+      "history": [
+        {
+          "event": "logout",
+          "at": "2024-01-15T09:30:00Z"
+        },
+        {
+          "event": "view",
+          "at": "2024-02-15T09:30:00Z"
+        },
+        {
+          "event": "view",
+          "at": "2024-03-15T09:30:00Z"
+        }
+      ]
+    },
+    {
+      "id": 1012,
+      "name": "Barbara Thompson",
+      "email": "user12@example.com",
+      "active": true,
+      "score": 40.38,
+      "address": {
+        "city": "Tokyo",
+        "zip": "39353",
+        "geo": {
+          "lat": 83.2405,
+          "lng": -89.3584
+        }
+      },
+      "tags": [
+        "json",
+        "ruby"
+      ],
+      "history": [
+        {
+          "event": "login",
+          "at": "2024-01-15T09:30:00Z"
+        }
+      ]
+    },
+    {
+      "id": 1013,
+      "name": "Ken Lovelace",
+      "email": "user13@example.com",
+      "active": true,
+      "score": 60.96,
+      "address": {
+        "city": "London",
+        "zip": "00854",
+        "geo": {
+          "lat": -39.8436,
+          "lng": 146.9757
+        }
+      },
+      "tags": [
+        "rust",
+        "systems",
+        "benchmark"
+      ],
+      "history": [
+        {
+          "event": "view",
+          "at": "2024-01-15T09:30:00Z"
+        },
+        {
+          "event": "logout",
+          "at": "2024-02-15T09:30:00Z"
+        }
+      ]
+    },
+    {
+      "id": 1014,
+      "name": "Donald Torvalds",
+      "email": "user14@example.com",
+      "active": true,
+      "score": 76.16,
+      "address": {
+        "city": "Tokyo",
+        "zip": "25342",
+        "geo": {
+          "lat": 54.5652,
+          "lng": -10.6918
+        }
+      },
+      "tags": [
+        "systems",
+        "web"
+      ],
+      "history": [
+        {
+          "event": "purchase",
+          "at": "2024-01-15T09:30:00Z"
+        },
+        {
+          "event": "view",
+          "at": "2024-02-15T09:30:00Z"
+        },
+        {
+          "event": "view",
+          "at": "2024-03-15T09:30:00Z"
+        }
+      ]
+    },
+    {
+      "id": 1015,
+      "name": "Ada Ritchie",
+      "email": "user15@example.com",
+      "active": false,
+      "score": 50.82,
+      "address": {
+        "city": "Berlin",
+        "zip": "49811",
+        "geo": {
+          "lat": -31.3274,
+          "lng": -100.7132
+        }
+      },
+      "tags": [
+        "json",
+        "parser"
+      ],
+      "history": [
+        {
+          "event": "view",
+          "at": "2024-01-15T09:30:00Z"
+        },
+        {
+          "event": "login",
+          "at": "2024-02-15T09:30:00Z"
+        },
+        {
+          "event": "login",
+          "at": "2024-03-15T09:30:00Z"
+        }
+      ]
+    },
+    {
+      "id": 1016,
+      "name": "Ken Knuth",
+      "email": "user16@example.com",
+      "active": false,
+      "score": 83.77,
+      "address": {
+        "city": "Seoul",
+        "zip": "39384",
+        "geo": {
+          "lat": -52.3671,
+          "lng": 14.9213
+        }
+      },
+      "tags": [
+        "json",
+        "infra"
+      ],
+      "history": [
+        {
+          "event": "view",
+          "at": "2024-01-15T09:30:00Z"
+        },
+        {
+          "event": "login",
+          "at": "2024-02-15T09:30:00Z"
+        }
+      ]
+    },
+    {
+      "id": 1017,
+      "name": "Linus Lovelace",
+      "email": "user17@example.com",
+      "active": false,
+      "score": 99.63,
+      "address": {
+        "city": "Kyoto",
+        "zip": "29855",
+        "geo": {
+          "lat": 23.9583,
+          "lng": -57.9493
+        }
+      },
+      "tags": [
+        "json",
+        "parser",
+        "systems"
+      ],
+      "history": [
+        {
+          "event": "view",
+          "at": "2024-01-15T09:30:00Z"
+        },
+        {
+          "event": "login",
+          "at": "2024-02-15T09:30:00Z"
+        }
+      ]
+    }
+  ]
+}
